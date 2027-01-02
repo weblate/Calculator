@@ -125,4 +125,13 @@
     <string name="unit_energy_electronvolt">Elektronvolt</string>
     <string name="unit_energy_btu">British thermal unit</string>
     <string name="unit_energy_therm">Therm</string>
+    <string name="more_digits_unavailable">Kan niet meer decimalen berekenen</string>
+    <string name="nonpositive_log">Voor logaritmen is een getal groter dan 0 nodig</string>
+    <string name="invalid_factorial">Voer nul of een positief geheel getal in voor een faculteit</string>
+    <string name="invalid_root_degree">Gebruik een geheel getal dat niet nul is voor de graad van de wortel</string>
+    <string name="negative_even_root">Een negatief getal heeft geen reële even wortel</string>
+    <string name="more_digits">Meer decimalen</string>
+    <string name="unit_data_pebibyte">Pebibyte</string>
+    <string name="unit_data_pebibit">Pebibit</string>
+    <string name="unit_data_tebibyte">Tebibyte</string>
 </resources>
