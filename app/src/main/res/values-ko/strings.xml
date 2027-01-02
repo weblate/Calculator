@@ -53,7 +53,7 @@
     <string name="unit_temperature_rankine">란씨</string>
     <string name="unit_temperature_kelvin">켈빈</string>
     <string name="unit_time">시간</string>
-    <string name="unit_time_hour">시</string>
+    <string name="unit_time_hour">시간</string>
     <string name="unit_time_minute">분</string>
     <string name="unit_time_second">초</string>
     <string name="unit_time_millisecond">밀리초</string>
@@ -125,7 +125,7 @@
     <string name="unit_energy_therm">섬</string>
     <string name="unit_energy_foot_pound">피트-파운드</string>
     <string name="unit_energy_erg">에르그</string>
-    <string name="switch_to_radians">라디안으로 전환</string>
+    <string name="switch_to_radians">라디안 단위로 전환</string>
     <string name="switch_to_degrees">도 단위로 전환</string>
     <string name="inverse_functions_description">역함수</string>
     <string name="hyperbolic_functions_description">쌍곡선 함수</string>
@@ -143,7 +143,7 @@
     <string name="inverse_hyperbolic_tangent_description">역쌍곡탄젠트</string>
     <string name="square_root_description">제곱근</string>
     <string name="cube_root_description">세제곱근</string>
-    <string name="nth_root_description">N제곱근</string>
+    <string name="nth_root_description">n제곱근</string>
     <string name="square_description">제곱</string>
     <string name="cube_description">세제곱</string>
     <string name="power_description">거듭제곱</string>
@@ -205,7 +205,7 @@
     <string name="unit_data_pebibyte">페비바이트</string>
     <string name="more_digits">자릿수 더 보기</string>
     <string name="negative_even_root">음수의 짝수 거듭제곱근은 실수 범위에 없습니다</string>
-    <string name="invalid_root_degree">거듭제곱근의 근지수는 0이 아닌 정수여야 합니다</string>
+    <string name="invalid_root_degree">근지수는 0이 아닌 정수여야 합니다</string>
     <string name="invalid_factorial">계승은 0 이상의 정수에만 쓸 수 있습니다</string>
     <string name="nonpositive_log">로그는 0보다 큰 수에만 쓸 수 있습니다</string>
     <string name="more_digits_unavailable">더 많은 자리까지 계산할 수 없습니다</string>
