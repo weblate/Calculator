@@ -182,4 +182,23 @@
     <string name="more_digits_unavailable">Es konnten keine weiteren Ziffern berechnet werden</string>
     <string name="switch_to_radians">Zu Radiant wechseln</string>
     <string name="switch_to_degrees">Zu Grad wechseln</string>
+    <string name="inverse_functions_description">Umkehrfunktionen</string>
+    <string name="hyperbolic_functions_description">Hyperbolische Funktionen</string>
+    <string name="tangent_description">Tangens</string>
+    <string name="hyperbolic_sine_description">Hyperbelsinus</string>
+    <string name="hyperbolic_cosine_description">Hyperbelkosinus</string>
+    <string name="hyperbolic_tangent_description">Hyperbeltangens</string>
+    <string name="nth_root_description">n-te Wurzel</string>
+    <string name="factorial_description">Fakultät</string>
+    <string name="reciprocal_description">Kehrwert</string>
+    <string name="absolute_value_description">Absolutwert</string>
+    <string name="natural_logarithm_description">Natürlicher Logarithmus</string>
+    <string name="common_logarithm_description">Zehnerlogarithmus</string>
+    <string name="binary_logarithm_description">Zweierlogarithmus</string>
+    <string name="next_scientific_page">Wissenschaftliche Funktionen, Seite %1$d von %2$d. Nächste Seite anzeigen</string>
+    <string name="parentheses">Runde Klammern</string>
+    <string name="memory_recall">Speicher abrufen</string>
+    <string name="invalid_root_degree">Verwende für den Wurzelgrad eine ganze Zahl ungleich Null</string>
+    <string name="invalid_factorial">Gib für eine Fakultät eine Null oder eine positive ganze Zahl ein</string>
+    <string name="nonpositive_log">Logarithmen erfordern eine Zahl größer als 0</string>
 </resources>
