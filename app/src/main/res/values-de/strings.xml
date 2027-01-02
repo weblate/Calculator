@@ -180,4 +180,6 @@
     <string name="undefined_result">Für diese Eingabe nicht definiert</string>
     <string name="negative_even_root">Eine negative Zahl hat keine reelle gerade Wurzel</string>
     <string name="more_digits_unavailable">Es konnten keine weiteren Ziffern berechnet werden</string>
+    <string name="switch_to_radians">Zu Radiant wechseln</string>
+    <string name="switch_to_degrees">Zu Grad wechseln</string>
 </resources>
