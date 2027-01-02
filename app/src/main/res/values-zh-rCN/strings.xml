@@ -208,4 +208,5 @@
     <string name="invalid_factorial">对阶乘输入零或正整数</string>
     <string name="nonpositive_log">对数需要一个大于 0 的数</string>
     <string name="more_digits_unavailable">无法计算更多位数</string>
+    <string name="memory_recall">恢复记录</string>
 </resources>
